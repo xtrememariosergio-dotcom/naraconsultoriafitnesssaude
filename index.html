@@ -619,7 +619,7 @@
     );
 
     // Abre WhatsApp com os dados (substitua o número abaixo pelo seu)
-    window.open('https://wa.me/' + document.getElementById('wpp-number').value.replace(/\D/g,'') + '?text=' + msg, '_blank');
+    window.location.href = 'https://wa.me/5521980826391?text=' + msg;
 
     document.getElementById('form-body').style.display = 'none';
     document.getElementById('form-header').style.display = 'none';
